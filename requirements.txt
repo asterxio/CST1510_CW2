@@ -5,4 +5,8 @@ requests
 bcrypt
 streamlit>=1.28
 openai>=1.0
-pytests
+pandas
+bcrypt
+streamlit
+openai
+pytest
